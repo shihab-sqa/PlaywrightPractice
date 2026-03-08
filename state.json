@@ -6,7 +6,7 @@
       "localStorage": [
         {
           "name": "token",
-          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NmQxNWYwNGFlMmFmZDRjMGI1ZjhkMzYiLCJ1c2VyRW1haWwiOiJzaGloYWJ6emhhc2FuQGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjE3NDc4MzQ4MTMsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NzE2NzM4MDUsImV4cCI6MTgwMzIzMTQwNX0.itE-BIQTGXinqS78nyAS1JgnzNDIthz8TNaJaJUD948"
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NmQxNWYwNGFlMmFmZDRjMGI1ZjhkMzYiLCJ1c2VyRW1haWwiOiJzaGloYWJ6emhhc2FuQGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjE3NDc4MzQ4MTMsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NzI3MzE2MDksImV4cCI6MTgwNDI4OTIwOX0.7d2Ol3uRtc-tG-ZsjZ_j2HQxqe-6xBfALKm2dcx0xjQ"
         }
       ]
     }
